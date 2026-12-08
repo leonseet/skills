@@ -1,0 +1,5 @@
+interface:
+  display_name: "Show Me More"
+  short_description: "Explain the current topic visually, with inline HTML diagrams"
+policy:
+  allow_implicit_invocation: false

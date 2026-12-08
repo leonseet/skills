@@ -38,6 +38,7 @@ Skills authored in this package. Install with `npx skills add leonseet/skills`.
 | create-control-skill   | Generate a proven control-<service> skill for operating a company service through one CLI | `npx skills add leonseet/skills@create-control-skill`   |
 | notion-review-comments | Answer and act on the open review comments of a Notion page                               | `npx skills add leonseet/skills@notion-review-comments` |
 | push-leon-skills       | Package a local skill and push it to its home repo (this one or GitLab leon-skills)       | `npx skills add leonseet/skills@push-leon-skills`       |
+| show-me-more           | Explain the current topic visually, with inline HTML diagrams where they show it better   | `npx skills add leonseet/skills@show-me-more`           |
 
 ## License
 
