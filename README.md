@@ -40,6 +40,7 @@ Skills authored in this package. Install with `npx skills add leonseet/skills`.
 | push-leon-skills       | Package a local skill and push it to its home repo (this one or GitLab leon-skills)       | `npx skills add leonseet/skills@push-leon-skills`       |
 | show-me-more           | Explain the current topic visually, with inline HTML diagrams where they show it better   | `npx skills add leonseet/skills@show-me-more`           |
 | fan-out                | Send one brief to every favourite model in T3 Code as subagents, then consolidate         | `npx skills add leonseet/skills@fan-out`                |
+| in-your-own-words      | Restate the user's goals and the problem they're solving, in the agent's own words        | `npx skills add leonseet/skills@in-your-own-words`      |
 
 ## License
 
