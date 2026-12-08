@@ -1,0 +1,5 @@
+interface:
+  display_name: "Fan Out"
+  short_description: "Send one brief to every favourite model in T3 Code"
+policy:
+  allow_implicit_invocation: false

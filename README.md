@@ -39,6 +39,7 @@ Skills authored in this package. Install with `npx skills add leonseet/skills`.
 | notion-review-comments | Answer and act on the open review comments of a Notion page                               | `npx skills add leonseet/skills@notion-review-comments` |
 | push-leon-skills       | Package a local skill and push it to its home repo (this one or GitLab leon-skills)       | `npx skills add leonseet/skills@push-leon-skills`       |
 | show-me-more           | Explain the current topic visually, with inline HTML diagrams where they show it better   | `npx skills add leonseet/skills@show-me-more`           |
+| fan-out                | Send one brief to every favourite model in T3 Code as subagents, then consolidate         | `npx skills add leonseet/skills@fan-out`                |
 
 ## License
 
