@@ -26,7 +26,16 @@ Done when a reader with none of this thread could answer from the brief alone.
 
 Call `orchestrator_capabilities`. The panel is every model marked `favorite: true`, your own model included: a fresh child is not anchored on this thread the way you are.
 
-Start one child per panel model in a single turn, the brief verbatim as its whole task. Each child's options (effort and the rest) are whatever its favourite entry carries; an option the entry leaves unset stays unset, so the model's own default applies. The panel is only ever favourites: when a model cannot start, name it to the user and carry on with the rest. With fewer than two children running, tell the user and stop.
+Start one child per panel model in a single turn, the brief verbatim as its whole task. The panel is only ever favourites: when a model cannot start, name it to the user and carry on with the rest. With fewer than two children running, tell the user and stop.
+
+Each child runs at the effort this table gives its model, set through whichever option `orchestrator_capabilities` lists as that model's effort (`effort`, `reasoningEffort`, `reasoning_effort`, `thought_level`). A favourite missing from the table runs at its model's default.
+
+| Model | Effort |
+| --- | --- |
+| `gpt-6.2-astra` | medium |
+| `claude-fable-5-2` | medium |
+| `gemini-4-neon` | medium |
+| `grok-4.7` | high |
 
 Done when every started child has reported or failed.
 
