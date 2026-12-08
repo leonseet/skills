@@ -26,7 +26,7 @@ Done when a reader with none of this thread could answer from the brief alone.
 
 Call `orchestrator_capabilities`. The panel is every model marked `favorite: true`, your own model included: a fresh child is not anchored on this thread the way you are.
 
-Start one child per panel model in a single turn, the brief verbatim as its whole task, model options at their defaults. The panel is only ever favourites: when a model cannot start, name it to the user and carry on with the rest. With fewer than two children running, tell the user and stop.
+Start one child per panel model in a single turn, the brief verbatim as its whole task. Each child's options (effort and the rest) are whatever its favourite entry carries; an option the entry leaves unset stays unset, so the model's own default applies. The panel is only ever favourites: when a model cannot start, name it to the user and carry on with the rest. With fewer than two children running, tell the user and stop.
 
 Done when every started child has reported or failed.
 
