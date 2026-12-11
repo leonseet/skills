@@ -30,7 +30,7 @@ Reach for HTML readily: it is the higher-fidelity option and the reason this ski
 
 ## Inline HTML diagrams
 
-Render the diagram in the conversation when the host offers a way to show HTML inline (for example a render tool that displays a page in the thread). Preview it first if a preview tool exists, check the screenshot, then render.
+Render the diagram in the conversation when the host offers a way to show HTML inline (for example a render tool that displays a page in the thread). Preview it first if a preview tool exists, check the screenshot, then render. Pass the HTML to those tools inline, as a string: some hosts reject a file path. Write a file only when the host has no inline rendering.
 
 - A rendered page usually appears as one block, separate from the reply text. When there are several diagrams, build one page and put each diagram directly under the short text it supports, so the user reads explanation and picture together. Keep the reply itself to what the page does not say.
 - Draw one idea per diagram. Use the real names, labels, and numbers from the topic, not placeholders.
